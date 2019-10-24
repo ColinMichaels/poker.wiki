@@ -1,3 +1,3 @@
-###Welcome to the poker wiki!
+# Welcome to the poker wiki!
 
-``` $game = (new Game)->create(5); 
+`` $game = (new Game)->create(5); ``
